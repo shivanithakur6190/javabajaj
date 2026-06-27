@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: bfhl-api
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: APP_USER_FULL_NAME
+        value: shivani_thakur        
+      - key: APP_USER_DOB
+        value: 23042006 
+      - key: APP_USER_EMAIL
+        value: shivani1478.be23@chitkarauniversity.edu.in
+      - key: APP_USER_ROLL_NUMBER
+        value: 2311981478
